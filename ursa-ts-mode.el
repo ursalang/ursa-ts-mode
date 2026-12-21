@@ -101,7 +101,7 @@
    '((["[" "]" "{" "}"]) @font-lock-bracket-face)
    :language 'ursa
    :feature 'keyword
-   '((["and" "asm" "await" "break" (continue) "else" "enum" "for" "fn" "gen" "if" "impl" "in" "launch" "let" "loop" "match" "not" "or" "pub" "return" "struct" "trait" "use" "var" "yield"])
+   '((["and" "asm" "await" "break" (continue) "else" "enum" "for" "fn" "gen" "if" "impl" "in" "is" "launch" "let" "loop" "match" "not" "or" "pub" "return" "struct" "trait" "use" "var" "yield"])
      @font-lock-keyword-face)
    :language 'ursa
    :feature 'function-name
