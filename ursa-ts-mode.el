@@ -118,7 +118,7 @@
      (named_type (identifier) @font-lock-type-face))
    :language 'ursa
    :feature 'constant
-   '([(null) (bool)] @font-lock-constant-face)
+   '([(void) (bool)] @font-lock-constant-face)
    :language 'ursa
    :feature 'variable
    '([(identifier)] @font-lock-variable-name-face)
